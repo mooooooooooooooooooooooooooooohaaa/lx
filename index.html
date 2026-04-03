@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury | Under Maintenance</title>
+    
+    <link rel="icon" type="image/png" href="favicon.png"> 
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;700&display=swap" rel="stylesheet">
+    
+
+    
+    <style>
+       
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #000000;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .maintenance-container {
+            width: 90%;
+            max-width: 600px;
+            z-index: 10;
+        }
+
+        /* Logo GIF Area */
+        .logo-area {
+            margin-bottom: 40px;
+        }
+
+        .logo-area img {
+            width: 280px; /* Rigel el kobr kima t7eb */
+            height: auto;
+            /* White neon glow effect */
+            filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.2));
+            animation: pulse 3s infinite ease-in-out;
+        }
+
+        /* Animation khfifa lel logo */
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.9; }
+            50% { transform: scale(1.02); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.9; }
+        }
+
+        /* Text Styles */
+        .status-tag {
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            font-size: 11px;
+            color: #555; /* Ghame9 chwaya */
+            margin-bottom: 15px;
+            font-weight: 400;
+        }
+
+        .main-title {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .description {
+            font-size: 14px;
+            color: #888;
+            line-height: 1.8;
+            margin-bottom: 35px;
+            max-width: 450px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Links & Buttons */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .link-item {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            padding-bottom: 5px;
+            transition: 0.3s;
+        }
+
+        .link-item:hover {
+            border-bottom: 1px solid #ffffff;
+            color: #aaa;
+        }
+
+        /* Footer */
+        .footer-brand {
+            position: absolute;
+            bottom: 40px;
+            font-size: 10px;
+            letter-spacing: 4px;
+            color: #222;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="maintenance-container">
+
+        <div class="status-tag">Site under maintenance</div>
+        
+        <h1 class="main-title">STAY TUNED.</h1>
+
+        <p class="description">
+            WE ARE CURRENTLY UPDATING OUR PORTFOLIO TO PROVIDE YOU WITH A BETTER EXPERIENCE. 
+            SOMETHING BIG IS COMING SOON.
+        </p>
+
+        <div class="social-links">
+            <a href="https://discord.gg/lx5" class="link-item">DISCORD</a>        </div>
+
+        <div class="footer-brand">
+            © 2026 LUXURY | SYSTEM OFFLINE
+        </div>
+    </div>
+
+</body>
+</html>
